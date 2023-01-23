@@ -14,7 +14,7 @@
 
 **Electrical wiring**
 
-**Demo/Results **
+**Demo/Results**
 
 **Arduino Code**
 
