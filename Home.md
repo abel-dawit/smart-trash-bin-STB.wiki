@@ -6,7 +6,7 @@
 1. **Ultrasound sensor**
 2. **Servo Motor** 
 3. **Trash Box Assembly** 
-4. **Arduino Uno **
+4. **Arduino Uno**
 5. **Wire Harness** 
 6. **Base Platform** 
 
