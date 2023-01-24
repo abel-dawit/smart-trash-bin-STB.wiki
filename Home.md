@@ -3,8 +3,12 @@
 **Design**: We designed a controller for a two smart trash bin that are controlled by a single Arduino; The green basket is used for recyclable objects and the grey/white one for non-recyclables. Although our ultimate goal is to use vision based system such as Camera to detect the type of trash and open the corresponding bin, for now we have settled to let the user leverage their own vision to read the labels and decide where to throw their trash into. Our system uses the proximity to the bin to decide which one to open. We have written conditions that uses distance to the ultrasound sensor to decide which ones to open. 
 
 **Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
-1. **Ultrasound sensor** The sensor is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
+1. **Ultrasound sensor** The ultrasound sensor is used for range finding and is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. The ranging distance is between 2cm-4m.The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
 ![image](https://user-images.githubusercontent.com/123342332/214185054-733e63e7-06d8-4307-a05a-fe528d136ee4.png). 
+
+There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(Receive),and GND(Ground)
+
+![](https://cdn.sparkfun.com//assets/parts/1/3/5/0/8/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-04a.jpg)
 
 2. **Servo Motor: SG90 Micro-servo motor** 
 3. **Trash Box Assembly** 
