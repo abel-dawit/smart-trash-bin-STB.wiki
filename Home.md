@@ -2,13 +2,13 @@
 
 **Design**: We designed a controller for a two smart trash bin that are controlled by a single Arduino; The green basket is used for recyclable objects and the grey/white one for non-recyclables. Although our ultimate goal is to use vision based system such as Camera to detect the type of trash and open the corresponding bin, for now we have settled to let the user leverage their own vision to read the labels and decide where to throw their trash into. Our system uses the proximity to the bin to decide which one to open. We have written conditions that uses distance to the ultrasound sensor to decide which ones to open. 
 
-**Materials**:
-1. **Ultrasound sensor**
-2. **Servo Motor** 
+**Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
+1. **Ultrasound sensor** The sensor is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. 
+2. **Servo Motor: SG90 Micro-servo motor** 
 3. **Trash Box Assembly** 
 4. **Arduino Uno**
 5. **Wire Harness** 
-6. **Base Platform** 
+6. **Base Platform** Wooden platform that's used to attach the two bins and the electronics box. 
 
 **Assembly**
 
