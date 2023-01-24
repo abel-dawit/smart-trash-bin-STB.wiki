@@ -16,9 +16,13 @@ There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(
 5. **Electrical Wires**- A combinations of M2M, M2F and F2F
 6. **Base Platform** Wooden platform that's used to attach the two bins and the electronics box. 
 
-**Assembly**
 
 **Electrical wiring**
+
+<img width="941" alt="image" src="https://user-images.githubusercontent.com/123342332/214195310-bdb3f693-d215-4289-b02c-71dafc8c1b69.png">
+
+**Assembly**- Below is the diagram of the final assembly which includes both the mechanical and electrical connectivity 
+
 
 **Demo/Results**
 
