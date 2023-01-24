@@ -9,7 +9,7 @@
 2. **Servo Motor: SG90 Micro-servo motor** 
 3. **Trash Box Assembly** 
 4. **Arduino Uno**
-5. **Wire Harness** 
+5. **Electrical Wires**- A combinations of M2M, M2F and F2F
 6. **Base Platform** Wooden platform that's used to attach the two bins and the electronics box. 
 
 **Assembly**
