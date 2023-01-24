@@ -4,6 +4,8 @@
 
 **Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
 1. **Ultrasound sensor** The sensor is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. 
+![image](https://user-images.githubusercontent.com/123342332/214185054-733e63e7-06d8-4307-a05a-fe528d136ee4.png)
+
 2. **Servo Motor: SG90 Micro-servo motor** 
 3. **Trash Box Assembly** 
 4. **Arduino Uno**
