@@ -1,4 +1,4 @@
-**Motivation**: This is a smart trash bin project designed and excuted by Abel and Dawit Tadele. The motivation behind project STB is to encourage our high school classmates to separate recyclable and non-recyclable trashes while minimizing flies infestation in classrooms and school campus.
+**Motivation**: This is a smart trash bin project designed and excuted by Abel and Dawit Tadele. The motivation behind project STB is to encourage our high school classmates to separate recyclable and non-recyclable trashes while minimizing fly infestation in classrooms and school campus.
 
 **Design**: We designed a controller for a two smart trash bin that are controlled by a single Arduino; The green basket is used for recyclable objects and the grey/white one for non-recyclables. Although our ultimate goal is to use vision based system such as Camera to detect the type of trash and open the corresponding bin, for now we have settled to let the user leverage their own vision to read the labels and decide where to throw their trash into. Our system uses the proximity to the bin to decide which one to open. We have written conditions that uses distance to the ultrasound sensor to decide which ones to open. 
 
@@ -32,5 +32,5 @@ There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(
 
 **Future plans** 
 1. Add IR Sensor - PIR
-2. Add Temperature compensation for speed of sound 
-2. Add AQI monitoring 
+2. Add Temperature compensation for speed of sound. The speed of sound in air changes depending on temperature and humidity. By integrating RH and Temp sensors, a compensated sound speed can be used for measuring accurate distance from the transducer to the object
+2. Add AQI monitoring: This is also a great place to add additional sensing capability to provide real time status on air quality monitoring. 
