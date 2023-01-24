@@ -4,7 +4,7 @@
 
 **Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
 1. **Ultrasound sensor** The ultrasound sensor is used for range finding and is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. The ranging distance is between 2cm-4m.The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
-![image](https://user-images.githubusercontent.com/123342332/214185054-733e63e7-06d8-4307-a05a-fe528d136ee4.png). 
+<img width="682" alt="image" src="https://user-images.githubusercontent.com/123342332/214192455-ded6c5dc-2567-4ce8-880c-56963c734b02.png">. 
 
 There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(Receive),and GND(Ground)
 
