@@ -32,4 +32,5 @@ There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(
 
 **Future plans** 
 1. Add IR Sensor - PIR
+2. Add Temperature compensation for speed of sound 
 2. Add AQI monitoring 
