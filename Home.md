@@ -28,7 +28,7 @@ There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(
 
 **Arduino Code**
 
-**Challenges** 
+**Limitations** The ultrasound sensor uses the reflected signals to determine distance. However, for certain materials the transmitted sound wave either gets fully absorbed or is transmitted without any reflections. Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the ddetectablity. 
 
 **Future plans** 
 1. Add IR Sensor - PIR
