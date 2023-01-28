@@ -8,7 +8,7 @@
 
 There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(Receive),and GND(Ground). **VCC** is connected to **5V**, **GND** to **GND** pins on the Arduino. The **Trig** and **Echo** pins can go to any digital Arduino pin. 
 
-![](https://cdn.sparkfun.com//assets/parts/1/3/5/0/8/15569-Ultrasonic_Distance_Sensor_-_HC-SR04-04a.jpg)
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/123342332/215288546-e41082a7-1ac2-4666-a031-47813dea2ba0.png">
 
 Below are the specs for the ultrasound sensor:
 * Operating voltage = 5V DC
