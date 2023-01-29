@@ -20,7 +20,7 @@ Below are the specs for the ultrasound sensor:
 * Resolution/Accuracy = 3 mm
 ***
 
-2. **Servo Motor: SG90 Micro-servo motor** [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl)
+2. **Servo Motor: SG90 Micro-servo motor** [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl) controls the opening and closing of the cover. 
 
 ***
 
@@ -51,7 +51,7 @@ Below are the specs for the ultrasound sensor:
 
 **Arduino Code**
 
-**Limitations** The ultrasound sensor uses the reflected signals to determine distance. However, for certain materials the transmitted sound wave either gets fully absorbed or is transmitted without any reflections. Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the detectability. 
+**Limitations** The ultrasound sensor uses the reflected signals to the **Receiver** or **Echo** channel to determine distance to the obstacle. However, for certain materials the sound emitted by the **transmitter** or **Trig** either gets fully absorbed or is fully transmitted without any reflections back to the receiver.  Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the detectability. Furthermore, the speed of sound depends on temperature and humidity. The value we used for distance calculation is 343m/s which is the value at room temperature. In the future, we plan to add a temp-humidity sensor to measure ambient air humidity and temperature to compensate for the errors. 
 
 **Future plans** 
 1. Add IR Sensor - PIR
