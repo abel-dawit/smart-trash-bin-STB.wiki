@@ -1,10 +1,11 @@
 **Motivation**: This is a smart trash bin project designed and excuted by Abel and Dawit Tadele. The motivation behind project STB is to encourage our high school classmates to separate recyclable and non-recyclable trashes while minimizing fly infestation in classrooms and school campus.
 
 **Design**: We designed a controller for two smart trash bins that are controlled by a single Arduino. The green basket is used for recyclable objects, and the grey/white one for non-recyclables. Although our ultimate goal is to use a vision-based system, such as a camera, to detect the type of trash and open the corresponding bin, for now we have settled on letting the user leverage their own vision to read the labels and decide where to throw their trash. Our system uses proximity to the bin to decide which one to open. We have written conditions that use the distance to the ultrasound sensor to decide which bin to open. Each trash bin as its own dedicated ultrasound sensor.
+
 ***
 **Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
 1. **Ultrasound sensor** The ultrasound sensor is used for range finding and is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. In this case, the **Trig** pins sent the ultrasound waveform from the transmitter and the **Echo** pin listens for the reflected signal. The transmitter emits sound at 40KHz which travels through the surrounding air and if there's an obstacle or object on its path, it will bounce back to the receiver. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
-<img width="623" alt="image" src="https://user-images.githubusercontent.com/123342332/214193207-abcc6b64-f0c9-4c50-b65c-ed775fff28c4.png">. 
+<img width="623" alt="image" src="https://user-images.githubusercontent.com/123342332/214193207-abcc6b64-f0c9-4c50-b65c-ed775fff28c4.png">
 
 There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(Receive),and GND(Ground). **VCC** is connected to **5V**, **GND** to **GND** pins on the Arduino. The **Trig** and **Echo** pins can go to any digital Arduino pin. 
 
@@ -37,7 +38,9 @@ Below are the specs for the ultrasound sensor:
 **Electrical wiring**
 
 <img width="941" alt="image" src="https://user-images.githubusercontent.com/123342332/214195310-bdb3f693-d215-4289-b02c-71dafc8c1b69.png">
+
 ***
+
 **Assembly**- Below is the diagram of the final assembly which includes both the mechanical and electrical connectivity 
 
 ***
@@ -45,8 +48,6 @@ Below are the specs for the ultrasound sensor:
 **Demo/Results**
 
 Initial **Single Bin** [demo](https://youtube.com/shorts/rRR_Xoz0pNM?feature=share)
-
-
 
 ***
 
@@ -57,7 +58,9 @@ Below is the code we wrote to control the dual trash bin and can also be used fo
 ***
 
 **Limitations** The ultrasound sensor uses the reflected signals at the **Receiver** end or **Echo** channel to determine distance to the obstacle. However, for certain materials the sound emitted by the **transmitter** or **Trig** either gets fully absorbed or is fully transmitted without any reflections back to the receiver.  Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the detectability. Furthermore, the speed of sound depends on temperature and humidity. The value we used for distance calculation is 343m/s which is the value at room temperature. In the future, we plan to add a temp-humidity sensor to measure ambient air humidity and temperature to compensate for the errors. 
+
 ***
+
 **Future plans** 
 1. Add IR Sensor - PIR
 2. Add Temperature compensation for speed of sound. The speed of sound in air changes depending on temperature and humidity. By integrating RH and Temp sensors, a compensated sound speed can be used for measuring accurate distance from the transducer to the object
