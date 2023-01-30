@@ -1,7 +1,7 @@
 **Motivation**: This is a smart trash bin project designed and excuted by Abel and Dawit Tadele. The motivation behind project STB is to encourage our high school classmates to separate recyclable and non-recyclable trashes while minimizing fly infestation in classrooms and school campus.
 
 **Design**: We designed a controller for two smart trash bins that are controlled by a single Arduino. The green basket is used for recyclable objects, and the grey/white one for non-recyclables. Although our ultimate goal is to use a vision-based system, such as a camera, to detect the type of trash and open the corresponding bin, for now we have settled on letting the user leverage their own vision to read the labels and decide where to throw their trash. Our system uses proximity to the bin to decide which one to open. We have written conditions that use the distance to the ultrasound sensor to decide which bin to open. Each trash bin as its own dedicated ultrasound sensor.
-
+***
 **Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
 1. **Ultrasound sensor** The ultrasound sensor is used for range finding and is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. In this case, the **Trig** pins sent the ultrasound waveform from the transmitter and the **Echo** pin listens for the reflected signal. The transmitter emits sound at 40KHz which travels through the surrounding air and if there's an obstacle or object on its path, it will bounce back to the receiver. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf)
 <img width="623" alt="image" src="https://user-images.githubusercontent.com/123342332/214193207-abcc6b64-f0c9-4c50-b65c-ed775fff28c4.png">. 
@@ -18,22 +18,17 @@ Below are the specs for the ultrasound sensor:
 * Max range = 400 cm / 13 ft
 * Angle Span = < 15°
 * Resolution/Accuracy = 3 mm
-***
 
-2. **Servo Motor: SG90 Micro-servo motor** specs are linked here in the  [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl). The servo motor is used to control the opening and closing of the top cover based on distance calculated from the ultrasound sensor. 
-***
+2. **Servo Motor: SG90 Micro-servo motor** specs are linked here in the  [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl). The servo motor is used to control the opening and closing of the top cover based on distance calculated from the ultrasound sensor.
 
 3. **Trash Box Assembly** 
 
-***
 
 4. **Arduino Uno**
 
-***
 
 5. **Electrical Wires**- There are only two stores for buying hobby electronics in Ethiopia and we were very fortunate to be living close to one of them. The store had all combinations of male and female terminated wires for an easy integration of our project. We ordered a combinations of M2M, M2F and F2F cables so that we have better control on the length. 
 
-***
 
 6. **Base Platform** Wooden platform that's used to attach the two bins and the electronics box. 
 
