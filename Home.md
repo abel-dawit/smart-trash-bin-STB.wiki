@@ -39,6 +39,7 @@ Below are the specs for the ultrasound sensor:
 <img width="941" alt="image" src="https://user-images.githubusercontent.com/123342332/214195310-bdb3f693-d215-4289-b02c-71dafc8c1b69.png">
 ***
 **Assembly**- Below is the diagram of the final assembly which includes both the mechanical and electrical connectivity 
+
 ***
 
 **Demo/Results**
@@ -54,8 +55,9 @@ Initial **Single Bin** [demo](https://youtube.com/shorts/rRR_Xoz0pNM?feature=sha
 Below is the code we wrote to control the dual trash bin and can also be used for single trash bin. 
 
 ***
-**Limitations** The ultrasound sensor uses the reflected signals at the **Receiver** end or **Echo** channel to determine distance to the obstacle. However, for certain materials the sound emitted by the **transmitter** or **Trig** either gets fully absorbed or is fully transmitted without any reflections back to the receiver.  Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the detectability. Furthermore, the speed of sound depends on temperature and humidity. The value we used for distance calculation is 343m/s which is the value at room temperature. In the future, we plan to add a temp-humidity sensor to measure ambient air humidity and temperature to compensate for the errors. 
 
+**Limitations** The ultrasound sensor uses the reflected signals at the **Receiver** end or **Echo** channel to determine distance to the obstacle. However, for certain materials the sound emitted by the **transmitter** or **Trig** either gets fully absorbed or is fully transmitted without any reflections back to the receiver.  Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the detectability. Furthermore, the speed of sound depends on temperature and humidity. The value we used for distance calculation is 343m/s which is the value at room temperature. In the future, we plan to add a temp-humidity sensor to measure ambient air humidity and temperature to compensate for the errors. 
+***
 **Future plans** 
 1. Add IR Sensor - PIR
 2. Add Temperature compensation for speed of sound. The speed of sound in air changes depending on temperature and humidity. By integrating RH and Temp sensors, a compensated sound speed can be used for measuring accurate distance from the transducer to the object
