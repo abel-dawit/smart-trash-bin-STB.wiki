@@ -4,13 +4,9 @@
 
 ***
 **Materials**: Below are the list of materials needed to build this project with links and datasheet for parts that are available online. 
-1. **Ultrasound sensor** The ultrasound sensor is used for range finding and is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. In this case, the **Trig** pins sent the ultrasound waveform from the transmitter and the **Echo** pin listens for the reflected signal. The transmitter emits sound at 40KHz which travels through the surrounding air and if there's an obstacle or object on its path, it will bounce back to the receiver. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) 
+1. **Ultrasound sensor** The ultrasound sensor is used for range finding and is composed of two transducers; one is the transmitter which generates sound pulses and the other one is the is the receiver which listens to the reflected sound waves. In this case, the **Trig** pins sent the ultrasound waveform from the transmitter and the **Echo** pin listens for the reflected signal. The transmitter emits sound at 40KHz which travels through the surrounding air and if there's an obstacle or object on its path, it will bounce back to the receiver. The speed of sound in Air (V) * roundtrip time(T) divided by 2 is used to determine the distance of the object. The trigger distance for opening and closing the trash cover is programmable. The sensor can be purchased at [Sparkfun](https://www.sparkfun.com/products/15569)  and the details can be found in the [datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf). <img width="623" alt="image" src="https://user-images.githubusercontent.com/123342332/214193207-abcc6b64-f0c9-4c50-b65c-ed775fff28c4.png"> 
 
-There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(Receive),and GND(Ground).**VCC** is connected to **5V**, **GND** to **GND** pins on the Arduino. The **Trig** and **Echo** pins can go to any digital Arduino pin.
-<img width="623" alt="image" src="https://user-images.githubusercontent.com/123342332/214193207-abcc6b64-f0c9-4c50-b65c-ed775fff28c4.png"> 
-<img width="437" alt="image" src="https://user-images.githubusercontent.com/123342332/215288546-e41082a7-1ac2-4666-a031-47813dea2ba0.png"> 
-
-Below are the specs for the ultrasound sensor:
+There are only four pins that need to be wired; VCC(Power), Trig(Trigger), Echo(Receive),and GND(Ground).**VCC** is connected to **5V**, **GND** to **GND** pins on the Arduino. The **Trig** and **Echo** pins can go to any digital Arduino pin. Below are the specs for the ultrasound sensor:
 * Operating voltage = 5V DC
 * Operating current = 15mA
 * Operating frequency = 40KHz
@@ -18,6 +14,8 @@ Below are the specs for the ultrasound sensor:
 * Max range = 400 cm / 13 ft
 * Angle Span = < 15°
 * Resolution/Accuracy = 3 mm
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/123342332/215288546-e41082a7-1ac2-4666-a031-47813dea2ba0.png"> 
 
 2. **Servo Motor: SG90 Micro-servo motor** specs are linked here in the  [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl). The servo motor is used to control the opening and closing of the top cover based on distance calculated from the ultrasound sensor. The connection with Arduino is extremely easy. The servo has three leads. The brown cable is connected to Arduino Ground. The red cable is VCC which can be supplied with a voltage between 4.8V-7.2V. In our project, it is connected to Arduino 5V. The third lead, the orange one is the control signal which needs to be a PWM signal with a periodic time of 20ms or 50 Hertz 
 and a duty cycle of 1ms-2ms or 5-10%. While an on time of one 1ms represents the -90° position of the motor shafts, 1.5ms represent 0° position and 2ms the +90° position. That means you can rotate the shaft a total of 180°.<img width="1138" alt="image" src="https://user-images.githubusercontent.com/123342332/215369268-cc2d4e36-4ae1-418c-9346-ed5f888ade95.png">
