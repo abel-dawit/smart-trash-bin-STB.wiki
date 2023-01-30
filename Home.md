@@ -21,9 +21,8 @@ Below are the specs for the ultrasound sensor:
 * Resolution/Accuracy = 3 mm
 
 2. **Servo Motor: SG90 Micro-servo motor** specs are linked here in the  [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl). The servo motor is used to control the opening and closing of the top cover based on distance calculated from the ultrasound sensor. The connection with Arduino is extremely easy. The servo has three leads. The brown cable is connected to Arduino Ground. The red cable is VCC which can be supplied with a voltage between 4.8V-7.2V. In our project, it is connected to Arduino 5V. The third lead, the orange one is the control signal which needs to be a PWM signal with a periodic time of 20ms or 50 Hertz 
-and a duty cycle of 1ms-2ms. 
-While an on time of one millisecond represents the -90° position of the motor shafts, one point five milliseconds represent 0° position and 
-two milliseconds the plus 90° position. That means you can rotate the shaft a total of 180°. 
+and a duty cycle of 1ms-2ms or 5-10%. 
+While an on time of one 1ms represents the -90° position of the motor shafts, 1.5ms represent 0° position and 2ms the +90° position. That means you can rotate the shaft a total of 180°. 
 
 3. **Trash Box Assembly** 
 
