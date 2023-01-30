@@ -44,7 +44,9 @@ and a duty cycle of 1ms-2ms or 5-10%. While an on time of one 1ms represents the
 
 **Demo/Results**
 
-[![Watch the initial single bin demo video](https://user-images.githubusercontent.com/123342332/215370671-90e13d27-db82-4f2a-a34c-73adfc62f01b.jpg)](https://youtube.com/shorts/rRR_Xoz0pNM?feature=share)
+[![Watch the initial single bin demo video]
+<img width="1097" alt="image" src="https://user-images.githubusercontent.com/123342332/215371510-1bfde006-5dbc-4b17-92ac-c7e0bb4f95c7.png">
+](https://youtube.com/shorts/rRR_Xoz0pNM?feature=share)
 
 ***
 
