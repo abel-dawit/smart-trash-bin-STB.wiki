@@ -21,10 +21,14 @@ Below are the specs for the ultrasound sensor:
 2. **Servo Motor: SG90 Micro-servo motor** specs are linked here in the  [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl). The servo motor is used to control the opening and closing of the top cover based on distance calculated from the ultrasound sensor. The connection with Arduino is extremely easy. The servo has three leads. The brown cable is connected to Arduino Ground. The red cable is VCC which can be supplied with a voltage between 4.8V-7.2V. In our project, it is connected to Arduino 5V. The third lead, the orange one is the control signal which needs to be a PWM signal with a periodic time of 20ms or 50 Hertz 
 and a duty cycle of 1ms-2ms or 5-10%. While an on time of one 1ms represents the -90° position of the motor shafts, 1.5ms represent 0° position and 2ms the +90° position. That means you can rotate the shaft a total of 180°.<img width="1138" alt="image" src="https://user-images.githubusercontent.com/123342332/215369268-cc2d4e36-4ae1-418c-9346-ed5f888ade95.png">
 
-3. **Trash Box Assembly** 
+3. **Trash Box Assembly** The trash box assembly flow diagram below 
+
+<img width="905" alt="image" src="https://user-images.githubusercontent.com/123342332/218274238-58269656-2550-421d-80b7-7f19e662926d.png">
 
 
-4. **Arduino Uno**
+4. **Arduino Uno** [Arduino Uno](https://store-usa.arduino.cc/products/arduino-uno-rev3?gclid=CjwKCAiAlp2fBhBPEiwA2Q10Dycw2DeWnCg22XBfi3LHlH75epSNcwp81LxzpwxYF7LP0TNLkGHWexoCgU4QAvD_BwE) or [Arduino Mega](https://store-usa.arduino.cc/products/arduino-mega-2560-rev3?gclid=CjwKCAiAlp2fBhBPEiwA2Q10D5xOt_CWKJLjFSv6C6a_r67u4jrcQTVSTgf3rVKrCBOZYbGLwuglTBoC-0kQAvD_BwE) can be used for this project but we used Arduino Uno for our dual smart trash bin project 
+
+![image](https://user-images.githubusercontent.com/123342332/218274345-dab761c4-abb1-4e5d-92ce-3802f9aa1f66.png)
 
 
 5. **Electrical Wires**- There are only two stores for buying hobby electronics in Ethiopia and we were very fortunate to be living close to one of them. The store had all combinations of male and female terminated wires for an easy integration of our project. We ordered a combinations of M2M, M2F and F2F cables so that we have better control on the length. 
