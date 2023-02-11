@@ -34,7 +34,7 @@ and a duty cycle of 1ms-2ms or 5-10%. While an on time of one 1ms represents the
 5. **Electrical Wires**- There are only two stores for buying hobby electronics in Ethiopia and we were very fortunate to be living close to one of them. The store had all combinations of male and female terminated wires for an easy integration of our project. We ordered a combinations of M2M, M2F and F2F cables so that we have better control on the length. 
 
 
-6. **Base Platform** Wooden platform that's used to attach the two bins and the electronics box. 
+6. **Base Platform** Wooden platform that's used to attach the two bins and the electronics box. We used a single platform because we only have one Arduino to control both of trash cans. For practical applications, we can still use a similar platform and single Arduino but the wiring for the sensors and the servo motor will need to come out on the on the bottom side so that it can be easily removed and swapped. To further improve ease of use and enable swap-ability, we can also integrate a magnetic contact based interface to connect with the Arduino pins 
 
 ***
 
@@ -66,5 +66,6 @@ Below is the code we wrote to control the dual trash bin and can also be used fo
 
 **Future plans** 
 1. Add IR Sensor - PIR
+2. Improve the base platform connections and wiring to be able to remove the individual trash bins easily 
 2. Add Temperature compensation for speed of sound. The speed of sound in air changes depending on temperature and humidity. By integrating RH and Temp sensors, a compensated sound speed can be used for measuring accurate distance from the transducer to the object
 2. Add AQI monitoring: This is also a great place to add additional sensing capability to provide real time status on air quality monitoring. 
