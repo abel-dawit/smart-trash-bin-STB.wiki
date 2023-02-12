@@ -69,7 +69,10 @@ Below is the code we wrote to control the dual trash bin and can also be used fo
 ***
 
 **Future plans** 
-1. Integrate A passive infrared sensor (PIR sensor) is an electronic that measures light radiating from objects in its field of view and it can be used for object detection.
-2. Improve the base platform connections and wiring harness to be able to remove the individual trash bins easily. For practical applications, we can still use a similar platform and single Arduino but the wiring for the sensors and the servo motor will need to come out on the on the bottom side so that it can be easily removed and swapped. To further improve ease of use and enable swap-ability, we can also integrate a magnetic contact based interface to connect with the Arduino pins which can easily unsnap when the user needs to empty it and snap back to connect the necessary contacts and keep them stable 
-2. Add Temperature compensation for speed of sound. The speed of sound in air changes depending on temperature and humidity. By integrating RH and Temp sensors, a compensated sound speed can be used for measuring accurate distance from the transducer to the object
-2. Add AQI monitoring: This is also a great place to add additional sensing capability to provide real time status on air quality monitoring. 
+1. Integrate a Passive Infrared Sensor (PIR sensor): PIR sensors are electronic devices that detect the presence of objects in their field of view by measuring the light radiating from them.
+
+2. Improve Base Platform Connections: To make it easier to remove individual trash bins, the wiring harness and connections of the base platform will be improved. The sensors and servo motor will be placed on the bottom side of the platform to allow for easy removal and swapping. Additionally, a magnetic contact-based interface will be integrated to connect with the Arduino pins, making it easier to unsnap and remove the bins for emptying.
+
+3. Add Temperature Compensation for Speed of Sound: The speed of sound in air changes with temperature and humidity. By integrating RH and temperature sensors, a compensated sound speed can be used for measuring accurate distances from the transducer to the object.
+
+4. AQI Monitoring: The platform will also be equipped with air quality monitoring capabilities to provide real-time updates on air quality.
