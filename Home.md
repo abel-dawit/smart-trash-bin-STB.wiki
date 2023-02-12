@@ -61,48 +61,7 @@ Watch the initial single bin demo video [<img width="1097" alt="image" src="http
 **Arduino Code**
 
 Below is the code we wrote to control the dual trash bin and can also be used for single trash bin. 
-`
-#include <Servo.h>
-const int trigPin = 5;
-const int echoPin = 6;
-const int arduinoLed = 13;
 
-Servo myservo;  // create servo object to control a servo
-
-float duration, distance;
-
-void setup() {
-  pinMode(trigPin, OUTPUT);
-  pinMode(echoPin, INPUT);
-  pinMode(arduinoLed, OUTPUT);
-  myservo.attach(9);
-  Serial.begin(9600);
-}
-
-void loop() {
-  digitalWrite(trigPin, LOW);
-  delayMicroseconds(2);
-  digitalWrite(trigPin, HIGH);
-  delayMicroseconds(10);
-  digitalWrite(trigPin, LOW);
-
-  duration = pulseIn(echoPin, HIGH);
-  distance = (duration*.0343)/2;
-  Serial.print("Distance: ");
-  Serial.println(distance);
-  
-  if(distance<20){
-    digitalWrite(arduinoLed, HIGH);
-    myservo.write(0);
-    delay(5000);
-  }
-  else{
-    digitalWrite(arduinoLed, LOW);
-    myservo.write(180);
-  }
-  
-  delay(100);
-}`
 ***
 
 **Limitations** The ultrasound sensor calculates the distance to an obstacle by measuring the time it takes for the emitted sound waves to be reflected back to the receiver, or Echo channel. However, the sensor may not work effectively on certain materials that fully absorb or fully transmit the sound without reflection, such as soft materials and sponges. To overcome this limitation, we plan to integrate an IR sensor to enhance the detectability through sensor fusion with ultrasound. Additionally, the speed of sound is influenced by temperature and humidity, and for this project, we assumed a fixed value of 343m/s for the speed of sound at room temperature. In the future, we aim to add a temperature and humidity sensor to accurately measure the ambient air conditions and compensate for any errors in the distance calculation.
