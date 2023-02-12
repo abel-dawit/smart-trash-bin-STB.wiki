@@ -72,7 +72,7 @@ It is recommended to use a measurement cycle of over 60 milliseconds to prevent 
 
 **Demo/Results**
 
-Watch the initial single bin demo video [<img width="1097" alt="image" src="https://user-images.githubusercontent.com/123342332/215371510-1bfde006-5dbc-4b17-92ac-c7e0bb4f95c7.png">](https://youtube.com/shorts/rRR_Xoz0pNM?feature=share)
+Full video is located here  [<img width="353" alt="image" src="https://user-images.githubusercontent.com/123342332/218293481-4b17756c-32a9-4950-b22f-86949e4bb5e8.png">](https://youtu.be/L-KriGNh9iw)
 
 ***
 
