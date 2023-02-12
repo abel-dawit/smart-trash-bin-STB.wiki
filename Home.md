@@ -21,6 +21,16 @@ Below are the specs for the ultrasound sensor:
 * Angle Span = < 15°
 * Resolution/Accuracy = 3 mm
 
+**How does it actually work?**
+
+To measure the distance to an object using the ultrasonic module, you will need to send a short 10 microsecond (uS) pulse to the trigger input. This will activate the module, which will then emit an 8-cycle burst of ultrasound at a frequency of 40 kHz. The time between the emission of the trigger signal and the reception of the echoed from the object will determine the distance.
+
+The distance can be calculated using the following formula: distance in centimeters = time interval (in microseconds) divided by 58, or distance in inches = time interval (in microseconds) divided by 148.
+
+Alternatively, the distance can be calculated using the high level time and the speed of sound (which is approximately 340 meters per second) using the formula: distance = (high level time) * (velocity) / 2.
+
+It is recommended to use a measurement cycle of over 60 milliseconds to prevent interference between the trigger signal and the echo signal.
+<img width="1015" alt="image" src="https://user-images.githubusercontent.com/123342332/218291733-9ff2346e-8c20-467b-a92a-f9d359a4cd5c.png">
 
 2. **Servo Motor:The SG90 Micro-servo motor** is used in our project to control the opening and closing of the top cover based on the distance calculated from the ultrasound sensor. You can find the specifications of the servo motor in the attached [datasheet](https://www.amazon.com/Micro-Servos-Helicopter-Airplane-Controls/dp/B07MLR1498?crid=GE0AQEOIKH0G&keywords=SG90&qid=1668339645&sprefix=9g%2Bservo%2Bmotor%2Caps%2C539&sr=8-8&th=1&linkCode=sl1&tag=howto045-20&linkId=6fdd2d64320cbe9133dc62e4ee9e75d5&language=en_US&ref_=as_li_ss_tl). The connection between the servo motor and the Arduino is straightforward and requires only three wires. The brown wire is connected to the ground of the Arduino, the red wire is connected to the 5V of the Arduino, and the orange wire is the control signal that needs to be a pulse-width modulation (PWM) signal with a frequency of 50 Hertz and a duty cycle between 5% to 10%. The duty cycle determines the position of the motor shaft, with 1ms representing a -90° position, 1.5ms representing a 0° position, and 2ms representing a +90° position. This allows for a full 180° rotation of the motor shaft. <img width="1138" alt="image" src="https://user-images.githubusercontent.com/123342332/215369268-cc2d4e36-4ae1-418c-9346-ed5f888ade95.png">
 
