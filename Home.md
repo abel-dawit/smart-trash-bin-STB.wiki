@@ -69,10 +69,11 @@ Below is the code we wrote to control the dual trash bin and can also be used fo
 ***
 
 **Future plans** 
-1. Integrate a Passive Infrared Sensor (PIR sensor): PIR sensors are electronic devices that detect the presence of objects in their field of view by measuring the light radiating from them.
 
-2. Improve Base Platform Connections: To make it easier to remove individual trash bins, the wiring harness and connections of the base platform will be improved. The sensors and servo motor will be placed on the bottom side of the platform to allow for easy removal and swapping. Additionally, a magnetic contact-based interface will be integrated to connect with the Arduino pins, making it easier to unsnap and remove the bins for emptying.
+1. Integrate a Passive Infrared Sensor (PIR sensor): The PIR sensor is an electronic device that detects the presence of objects by measuring the light radiating from them. Integrating this technology can address the limitations of the ultrasonic sensor previously mentioned.
 
-3. Add Temperature Compensation for Speed of Sound: The speed of sound in air changes with temperature and humidity. By integrating RH and temperature sensors, a compensated sound speed can be used for measuring accurate distances from the transducer to the object.
+2. Enhance Base Platform Connections: The wiring harness and connections of the base platform will be improved to make it easier to remove individual trash bins. The sensors and servo motor will be placed on the bottom side of the platform for easy removal and swapping. A magnetic contact-based interface will be added to connect with the Arduino pins, enabling a snap-and-unsnap mechanism for easy removal and insertion of the bins.
 
-4. AQI Monitoring: The platform will also be equipped with air quality monitoring capabilities to provide real-time updates on air quality.
+3. Implement Temperature Compensation for Speed of Sound: The speed of sound in air changes with temperature and humidity. By incorporating RH and temperature sensors, a more accurate measurement of the distance from the transducer to the object can be achieved through the use of a compensated sound speed.
+
+4. Incorporate AQI Monitoring: The platform will be equipped with air quality monitoring capabilities to provide real-time updates on air quality. This feature can be particularly useful in crowded environments, such as classrooms.
