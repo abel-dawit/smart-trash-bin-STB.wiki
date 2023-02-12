@@ -6,8 +6,13 @@ We are confident that our hard work and dedication will pay off in the end and t
 
 **Design**: We have designed a controller for two smart trash bins using a single Arduino. The green basket is designated for recyclable waste, while the grey/white basket is for non-recyclable waste. While our ultimate goal is to implement a vision-based system using a camera to automatically detect the type of trash and open the appropriate bin, for now, the user is responsible for reading the labels and depositing their waste in the correct bin. Our current system uses proximity to the bin to determine which one to open. This is achieved by using ultrasound sensors, with each bin having its own dedicated sensor. Our software includes conditions that use the distance readings from the ultrasound sensors to determine which bin to open.
 
-To go directly to the YouTube demo video click below
+To go directly to the short YouTube demo video click below
+
 [<img width="1019" alt="image" src="https://user-images.githubusercontent.com/123342332/218293324-5c667df6-1a29-4984-a621-2c0d0e12a706.png">](https://youtu.be/9UsAyot8G78)
+
+The video for the single trash bin demo is here 
+
+[<img width="428" alt="image" src="https://user-images.githubusercontent.com/123342332/218293411-e832049f-8cea-481f-b788-c067e5669d60.png">](https://www.youtube.com/shorts/rRR_Xoz0pNM)
 
 ***
 **Materials**: The following is a list of materials required to construct this project, including links and datasheets for parts that can be found online. 
