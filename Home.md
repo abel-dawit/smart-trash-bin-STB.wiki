@@ -72,6 +72,7 @@ Watch the initial single bin demo video [<img width="1097" alt="image" src="http
 
 Below is the code we wrote to control the dual trash bin and can also be used for single trash bin. 
 
+Download the single trash bin code [here](https://github.com/abel-dawit/smart-trash-bin-STB/commit/f823d59fbc4354359226f15540c1a60e35d09afa)
 ***
 
 **Limitations** The ultrasound sensor calculates the distance to an obstacle by measuring the time it takes for the emitted sound waves to be reflected back to the receiver, or Echo channel. However, the sensor may not work effectively on certain materials that fully absorb or fully transmit the sound without reflection, such as soft materials and sponges. To overcome this limitation, we plan to integrate an IR sensor to enhance the detectability through sensor fusion with ultrasound. Additionally, the speed of sound is influenced by temperature and humidity, and for this project, we assumed a fixed value of 343m/s for the speed of sound at room temperature. In the future, we aim to add a temperature and humidity sensor to accurately measure the ambient air conditions and compensate for any errors in the distance calculation.
