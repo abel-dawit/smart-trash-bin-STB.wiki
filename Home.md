@@ -69,7 +69,7 @@ Below is the code we wrote to control the dual trash bin and can also be used fo
 ***
 
 **Future plans** 
-1. Add IR Sensor - PIR
-2. Improve the base platform connections and wiring to be able to remove the individual trash bins easily 
+1. Integrate A passive infrared sensor (PIR sensor) is an electronic that measures light radiating from objects in its field of view and it can be used for object detection.
+2. Improve the base platform connections and wiring harness to be able to remove the individual trash bins easily. For practical applications, we can still use a similar platform and single Arduino but the wiring for the sensors and the servo motor will need to come out on the on the bottom side so that it can be easily removed and swapped. To further improve ease of use and enable swap-ability, we can also integrate a magnetic contact based interface to connect with the Arduino pins which can easily unsnap when the user needs to empty it and snap back to connect the necessary contacts and keep them stable 
 2. Add Temperature compensation for speed of sound. The speed of sound in air changes depending on temperature and humidity. By integrating RH and Temp sensors, a compensated sound speed can be used for measuring accurate distance from the transducer to the object
 2. Add AQI monitoring: This is also a great place to add additional sensing capability to provide real time status on air quality monitoring. 
