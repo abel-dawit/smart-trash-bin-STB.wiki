@@ -26,7 +26,7 @@ Below are the specs for the ultrasound sensor:
 
 3. **Trash Box Assembly** The trash box assembly flow diagram below 
 
-<img width="905" alt="image" src="https://user-images.githubusercontent.com/123342332/218274238-58269656-2550-421d-80b7-7f19e662926d.png">
+<img width="906" alt="image" src="https://user-images.githubusercontent.com/123342332/218289937-9df51d2d-c0f7-4751-bda3-4380309a1de3.png">
 
 
 4. **Arduino Uno** [Arduino Uno](https://store-usa.arduino.cc/products/arduino-uno-rev3?gclid=CjwKCAiAlp2fBhBPEiwA2Q10Dycw2DeWnCg22XBfi3LHlH75epSNcwp81LxzpwxYF7LP0TNLkGHWexoCgU4QAvD_BwE) or [Arduino Mega](https://store-usa.arduino.cc/products/arduino-mega-2560-rev3?gclid=CjwKCAiAlp2fBhBPEiwA2Q10D5xOt_CWKJLjFSv6C6a_r67u4jrcQTVSTgf3rVKrCBOZYbGLwuglTBoC-0kQAvD_BwE) can be used for this project but we used Arduino Uno for our dual smart trash bin project 
