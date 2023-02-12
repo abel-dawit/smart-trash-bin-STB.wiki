@@ -49,6 +49,7 @@ and a duty cycle of 1ms-2ms or 5-10%. While an on time of one 1ms represents the
 ***
 
 **Assembly**- Below is the diagram of the final assembly which includes both the mechanical and electrical connectivity 
+![64F9EF52-8B63-4888-A2F9-11070D548A20 2](https://user-images.githubusercontent.com/123342332/218289705-c2d65a8f-4807-4031-955c-b1daeacda845.jpg)
 
 ***
 
