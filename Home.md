@@ -64,7 +64,7 @@ Below is the code we wrote to control the dual trash bin and can also be used fo
 
 ***
 
-**Limitations** The ultrasound sensor uses the reflected signals at the **Receiver** end or **Echo** channel to determine distance to the obstacle. However, for certain materials the sound emitted by the **transmitter** or **Trig** either gets fully absorbed or is fully transmitted without any reflections back to the receiver.  Some examples where this happened was very soft materials and sponges. We plan to address this limitations by integrating an IR sensor to enable sensor fusion with ultrasound and improve the detectability. Furthermore, the speed of sound depends on temperature and humidity. The value we used for distance calculation is 343m/s which is the value at room temperature. In the future, we plan to add a temp-humidity sensor to measure ambient air humidity and temperature to compensate for the errors. 
+**Limitations** The ultrasound sensor calculates the distance to an obstacle by measuring the time it takes for the emitted sound waves to be reflected back to the receiver, or Echo channel. However, the sensor may not work effectively on certain materials that fully absorb or fully transmit the sound without reflection, such as soft materials and sponges. To overcome this limitation, we plan to integrate an IR sensor to enhance the detectability through sensor fusion with ultrasound. Additionally, the speed of sound is influenced by temperature and humidity, and for this project, we assumed a fixed value of 343m/s for the speed of sound at room temperature. In the future, we aim to add a temperature and humidity sensor to accurately measure the ambient air conditions and compensate for any errors in the distance calculation.
 
 ***
 
