@@ -72,7 +72,9 @@ It is recommended to use a measurement cycle of over 60 milliseconds to prevent 
 
 **Demo/Results**
 
-Full video is located here  [<img width="353" alt="image" src="https://user-images.githubusercontent.com/123342332/218293481-4b17756c-32a9-4950-b22f-86949e4bb5e8.png">](https://youtu.be/L-KriGNh9iw)
+Full video is located here
+
+[<img width="353" alt="image" src="https://user-images.githubusercontent.com/123342332/218293481-4b17756c-32a9-4950-b22f-86949e4bb5e8.png">](https://youtu.be/L-KriGNh9iw)
 
 ***
 
